@@ -1,0 +1,23 @@
+correction de l'exercie 1 sur la structure conditionnelle avec la deuxième syntaxe de si.
+
+Algorithme                                        comparaison;
+
+
+var                          a,b: entiers;
+
+
+
+Début 
+
+		Afficher"Entrez le nombre a ...?";
+		saisir a;
+		Afficher"Entrez le nombre b ....?";
+
+
+	si a > b alors :
+	Afficher"le nombre a est le plus grand.";
+	sinon
+	Afficher"le nombre b est le plus grand.";
+	finsi
+
+Fin
